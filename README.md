@@ -14,30 +14,38 @@
 
 <!-- TRENDING_START -->
 
-### 2026-11-29
+### 2026-11-30
 
-1. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1509)
+1. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1662)
    - An agentic skills framework & software development methodology that works.
    - Source: github
 
-2. **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** `RL`, `Research`, `Core` (⭐ 1031)
+2. **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** `RL`, `Research`, `Core` (⭐ 1412)
    - AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
    - Source: github
 
-3. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** `LLM`, `Core` (⭐ 1003)
+3. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** `LLM`, `Core` (⭐ 1278)
    - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
    - Source: github
 
-4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** `LLM`, `Core` (⭐ 666)
+4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** `LLM`, `Core` (⭐ 1256)
    - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
    - Source: github
 
-5. **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** `LLM`, `Framework`, `RL` (⭐ 652)
+5. **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** `LLM`, `Framework`, `RL` (⭐ 1088)
    - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
    - Source: github
 
-6. **[Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)** `RL`, `Core` (⭐ 226)
-   - By whatisthiseven | 79 points
+6. **[I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)** `LLM` (⭐ 914)
+   - By umjunsik132 | 428 points
+   - Source: hackernews
+
+7. **[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)** `Vision`, `RL` (⭐ 239)
+   - By mariuz | 73 points
+   - Source: hackernews
+
+8. **[CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)** `LLM`, `Core` (⭐ 158)
+   - By Vxtzq | 28 points
    - Source: hackernews
 
 
