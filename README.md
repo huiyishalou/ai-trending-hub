@@ -14,30 +14,22 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-03
+### 2026-12-04
 
-1. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1775)
-   - An agentic skills framework & software development methodology that works.
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 1358)
+   - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-2. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `Framework`, `RL` (⭐ 1534)
-   - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+2. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** `RL`, `Research` (⭐ 466)
+   - TradingAgents: Towards Agentic Finance Research
    - Source: github
 
-3. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** `LLM`, `Core` (⭐ 1501)
-   - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-   - Source: github
+3. **[Plain Text Accounting](https://plaintextaccounting.org/)** `NLP`, `Core` (⭐ 328)
+   - By saikatsg | 129 points
+   - Source: hackernews
 
-4. **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** `RL`, `Research`, `Core` (⭐ 1277)
-   - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-   - Source: github
-
-5. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** `LLM`, `Core` (⭐ 1030)
-   - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-   - Source: github
-
-6. **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** `LLM`, `Framework`, `RL` (⭐ 780)
-   - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+4. **[Infisical/infisical](https://github.com/Infisical/infisical)** `RL`, `Core` (⭐ 205)
+   - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
    - Source: github
 
 
