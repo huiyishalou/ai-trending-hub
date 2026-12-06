@@ -14,47 +14,31 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-05
+### 2026-12-06
 
-1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2032)
-   - Skills for Real Engineers. Straight from my .agents directory.
-   - Source: github
-
-2. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** `RL`, `Core` (⭐ 1456)
+1. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** `RL`, `Core` (⭐ 2147)
    - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
    - Source: github
 
-3. **[Infisical/infisical](https://github.com/Infisical/infisical)** `RL`, `Core` (⭐ 944)
+2. **[Infisical/infisical](https://github.com/Infisical/infisical)** `RL`, `Core` (⭐ 1285)
    - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
    - Source: github
 
-4. **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** `LLM`, `RL`, `Core` (⭐ 791)
-   - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-   - Source: github
-
-5. **[Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench)** `RL`, `Research`, `Core` (⭐ 518)
-   - By lukaspetersson | 221 points
-   - Source: hackernews
-
-6. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 441)
+3. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 983)
    - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
    - Source: github
 
-7. **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** `LLM`, `Core` (⭐ 403)
-   - LLM inference in C/C++
-   - Source: github
+4. **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** `LLM`, `RL` (⭐ 957)
+   - By doener | 465 points
+   - Source: hackernews
 
-8. **[jundot/omlx](https://github.com/jundot/omlx)** `LLM`, `Core` (⭐ 162)
+5. **[jundot/omlx](https://github.com/jundot/omlx)** `LLM`, `Core` (⭐ 580)
    - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
    - Source: github
 
-9. **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** `LLM`, `RL` (⭐ 129)
-   - By doener | 5 points
-   - Source: hackernews
-
-10. **[Reinforcement Learning from Verifiable Rewards (eBook)](https://rlvrbook.com/)** `RL` (⭐ 116)
-   - By jonbaer | 11 points
-   - Source: hackernews
+6. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 155)
+   - Autonomous Hacking Agent for Red Team
+   - Source: github
 
 
 <!-- TRENDING_END -->
