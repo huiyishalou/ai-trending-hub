@@ -14,30 +14,34 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-06
+### 2026-12-07
 
-1. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** `RL`, `Core` (⭐ 2147)
+1. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** `RL`, `Core` (⭐ 5164)
    - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
    - Source: github
 
-2. **[Infisical/infisical](https://github.com/Infisical/infisical)** `RL`, `Core` (⭐ 1285)
+2. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 1376)
+   - Autonomous Hacking Agent for Red Team
+   - Source: github
+
+3. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** `LLM`, `RL` (⭐ 1313)
+   - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+   - Source: github
+
+4. **[Infisical/infisical](https://github.com/Infisical/infisical)** `RL`, `Core` (⭐ 1069)
    - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
    - Source: github
 
-3. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 983)
+5. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 995)
    - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
    - Source: github
 
-4. **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** `LLM`, `RL` (⭐ 957)
-   - By doener | 465 points
-   - Source: hackernews
-
-5. **[jundot/omlx](https://github.com/jundot/omlx)** `LLM`, `Core` (⭐ 580)
+6. **[jundot/omlx](https://github.com/jundot/omlx)** `LLM`, `Core` (⭐ 576)
    - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
    - Source: github
 
-6. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 155)
-   - Autonomous Hacking Agent for Red Team
+7. **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** `RL`, `Core` (⭐ 412)
+   - Make Any Website into CLI & Use your logged-in browser by AI agent.
    - Source: github
 
 
