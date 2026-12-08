@@ -14,34 +14,38 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-07
+### 2026-12-08
 
-1. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** `RL`, `Core` (⭐ 5164)
-   - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-   - Source: github
-
-2. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 1376)
+1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 1307)
    - Autonomous Hacking Agent for Red Team
    - Source: github
 
-3. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** `LLM`, `RL` (⭐ 1313)
-   - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+2. **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** `LLM`, `RL`, `Core` (⭐ 1076)
+   - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
    - Source: github
 
-4. **[Infisical/infisical](https://github.com/Infisical/infisical)** `RL`, `Core` (⭐ 1069)
-   - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-   - Source: github
-
-5. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 995)
+3. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 961)
    - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
    - Source: github
 
-6. **[jundot/omlx](https://github.com/jundot/omlx)** `LLM`, `Core` (⭐ 576)
-   - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+4. **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** `LLM`, `RL`, `Robotics`, `Core`, `Tools` (⭐ 463)
+   - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
    - Source: github
 
-7. **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** `RL`, `Core` (⭐ 412)
-   - Make Any Website into CLI & Use your logged-in browser by AI agent.
+5. **[Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)** `LLM`, `RL` (⭐ 257)
+   - By gmays | 76 points
+   - Source: hackernews
+
+6. **[zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)** `Framework`, `Core` (⭐ 118)
+   - Mesh optimization library that makes meshes smaller and faster to render
+   - Source: github
+
+7. **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)** `RL`, `Core` (⭐ 109)
+   - By nick_wolf | 14 points
+   - Source: hackernews
+
+8. **[goharbor/harbor](https://github.com/goharbor/harbor)** `Vision`, `Robotics`, `Core` (⭐ 76)
+   - Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
    - Source: github
 
 
