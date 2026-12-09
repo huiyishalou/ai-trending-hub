@@ -14,39 +14,47 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-08
+### 2026-12-09
 
-1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 1307)
+1. **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** `RL`, `Core` (⭐ 2861)
+   - Hindsight: Agent Memory That Learns
+   - Source: github
+
+2. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 1108)
    - Autonomous Hacking Agent for Red Team
    - Source: github
 
-2. **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** `LLM`, `RL`, `Core` (⭐ 1076)
-   - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-   - Source: github
+3. **[Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)** `Core` (⭐ 920)
+   - By goatley | 451 points
+   - Source: hackernews
 
-3. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 961)
-   - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-   - Source: github
-
-4. **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** `LLM`, `RL`, `Robotics`, `Core`, `Tools` (⭐ 463)
+4. **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** `LLM`, `RL`, `Robotics`, `Core`, `Tools` (⭐ 909)
    - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
    - Source: github
 
-5. **[Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)** `LLM`, `RL` (⭐ 257)
-   - By gmays | 76 points
-   - Source: hackernews
-
-6. **[zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)** `Framework`, `Core` (⭐ 118)
-   - Mesh optimization library that makes meshes smaller and faster to render
+5. **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** `LLM`, `RL` (⭐ 817)
+   - Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow
    - Source: github
 
-7. **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)** `RL`, `Core` (⭐ 109)
-   - By nick_wolf | 14 points
+6. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 745)
+   - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+   - Source: github
+
+7. **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** `LLM`, `RL`, `Core` (⭐ 536)
+   - Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+   - Source: github
+
+8. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 441)
+   - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+   - Source: github
+
+9. **[Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)** `Framework`, `RL` (⭐ 109)
+   - By gidellav | 7 points
    - Source: hackernews
 
-8. **[goharbor/harbor](https://github.com/goharbor/harbor)** `Vision`, `Robotics`, `Core` (⭐ 76)
-   - Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
-   - Source: github
+10. **[.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)** `Framework`, `Core` (⭐ 77)
+   - By testemailfordg2 | 11 points
+   - Source: hackernews
 
 
 <!-- TRENDING_END -->
