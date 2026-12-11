@@ -14,47 +14,39 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-09
+### 2026-12-11
 
-1. **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** `RL`, `Core` (⭐ 2861)
+1. **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** `RL`, `Core` (⭐ 4071)
    - Hindsight: Agent Memory That Learns
    - Source: github
 
-2. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 1108)
-   - Autonomous Hacking Agent for Red Team
+2. **[zed-industries/gpui](https://github.com/zed-industries/gpui)** `Framework`, `Core` (⭐ 1727)
+   - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
    - Source: github
 
-3. **[Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)** `Core` (⭐ 920)
-   - By goatley | 451 points
-   - Source: hackernews
-
-4. **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** `LLM`, `RL`, `Robotics`, `Core`, `Tools` (⭐ 909)
-   - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+3. **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** `LLM`, `RL`, `Core` (⭐ 1627)
+   - AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
    - Source: github
 
-5. **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** `LLM`, `RL` (⭐ 817)
-   - Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow
-   - Source: github
-
-6. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 745)
-   - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-   - Source: github
-
-7. **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** `LLM`, `RL`, `Core` (⭐ 536)
-   - Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
-   - Source: github
-
-8. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 441)
+4. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 914)
    - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
    - Source: github
 
-9. **[Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)** `Framework`, `RL` (⭐ 109)
-   - By gidellav | 7 points
+5. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 775)
+   - The agent that grows with you
+   - Source: github
+
+6. **[Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)** `Robotics`, `Core` (⭐ 97)
+   - By lobo_tuerto | 7 points
    - Source: hackernews
 
-10. **[.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)** `Framework`, `Core` (⭐ 77)
-   - By testemailfordg2 | 11 points
+7. **[pi_agent_rust – Native AI coding agent CLI written in Rust](https://github.com/Dicklesworthstone/pi_agent_rust)** `RL`, `Core` (⭐ 89)
+   - By Bluestein | 3 points
    - Source: hackernews
+
+8. **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** `RL`, `Core` (⭐ 32)
+   - Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+   - Source: github
 
 
 <!-- TRENDING_END -->
