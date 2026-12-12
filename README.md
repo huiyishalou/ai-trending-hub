@@ -14,38 +14,58 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-11
+### 2026-12-12
 
-1. **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** `RL`, `Core` (⭐ 4071)
-   - Hindsight: Agent Memory That Learns
-   - Source: github
-
-2. **[zed-industries/gpui](https://github.com/zed-industries/gpui)** `Framework`, `Core` (⭐ 1727)
-   - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-   - Source: github
-
-3. **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** `LLM`, `RL`, `Core` (⭐ 1627)
+1. **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** `LLM`, `RL`, `Core` (⭐ 2930)
    - AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
    - Source: github
 
-4. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 914)
+2. **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** `RL`, `Core` (⭐ 2350)
+   - Hindsight: Agent Memory That Learns
+   - Source: github
+
+3. **[zed-industries/gpui](https://github.com/zed-industries/gpui)** `Framework`, `Core` (⭐ 1965)
+   - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+   - Source: github
+
+4. **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** `RL`, `Core` (⭐ 1205)
+   - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+   - Source: github
+
+5. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 968)
    - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
    - Source: github
 
-5. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 775)
-   - The agent that grows with you
+6. **[GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)** `LLM` (⭐ 526)
+   - By waximabbax | 212 points
+   - Source: hackernews
+
+7. **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** `LLM`, `RL` (⭐ 430)
+   - By mrkn1 | 172 points
+   - Source: hackernews
+
+8. **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** `RL`, `Core` (⭐ 404)
+   - Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
    - Source: github
 
-6. **[Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)** `Robotics`, `Core` (⭐ 97)
-   - By lobo_tuerto | 7 points
+9. **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** `LLM`, `RL`, `Core`, `Tools` (⭐ 365)
+   - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+   - Source: github
+
+10. **[vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)** `LLM`, `Core` (⭐ 142)
+   - By gmays | 19 points
    - Source: hackernews
 
-7. **[pi_agent_rust – Native AI coding agent CLI written in Rust](https://github.com/Dicklesworthstone/pi_agent_rust)** `RL`, `Core` (⭐ 89)
-   - By Bluestein | 3 points
+11. **[France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)** `Framework`, `Core` (⭐ 111)
+   - By alberto-m | 15 points
    - Source: hackernews
 
-8. **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** `RL`, `Core` (⭐ 32)
-   - Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+12. **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** `Framework`, `RL`, `Core` (⭐ 103)
+   - Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+   - Source: github
+
+13. **[weave-os/router](https://github.com/weave-os/router)** `RL`, `Core`, `Tools` (⭐ 86)
+   - Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
    - Source: github
 
 
