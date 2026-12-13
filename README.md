@@ -14,43 +14,35 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-12
+### 2026-12-13
 
-1. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 2417)
-   - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-   - Source: github
-
-2. **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** `RL`, `Core` (⭐ 2046)
+1. **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** `RL`, `Core` (⭐ 2429)
    - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
    - Source: github
 
-3. **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** `Robotics`, `Core` (⭐ 1979)
-   - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+2. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 2047)
+   - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
    - Source: github
 
-4. **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** `LLM`, `RL`, `Core` (⭐ 1796)
-   - AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-   - Source: github
+3. **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** `Vision`, `Research` (⭐ 1376)
+   - By momentmaker | 711 points
+   - Source: hackernews
 
-5. **[zed-industries/gpui](https://github.com/zed-industries/gpui)** `Framework`, `Core` (⭐ 1187)
-   - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-   - Source: github
-
-6. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 689)
+4. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 1126)
    - The agent that grows with you
    - Source: github
 
-7. **[weave-os/router](https://github.com/weave-os/router)** `RL`, `Core`, `Tools` (⭐ 554)
-   - Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
-   - Source: github
-
-8. **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** `LLM`, `RL`, `Core` (⭐ 503)
-   - The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
-   - Source: github
-
-9. **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** `Vision`, `Research` (⭐ 425)
-   - By momentmaker | 183 points
+5. **[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)** `RL`, `Core` (⭐ 691)
+   - By xnx | 337 points
    - Source: hackernews
+
+6. **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** `LLM`, `Core` (⭐ 428)
+   - Hundreds of models & providers. One command to find what runs on your hardware.
+   - Source: github
+
+7. **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** `Framework`, `RL`, `Core` (⭐ 109)
+   - Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+   - Source: github
 
 
 <!-- TRENDING_END -->
