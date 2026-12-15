@@ -14,35 +14,39 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-13
+### 2026-12-15
 
-1. **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** `RL`, `Core` (⭐ 2429)
-   - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-   - Source: github
-
-2. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 2047)
+1. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 2875)
    - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
    - Source: github
 
-3. **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** `Vision`, `Research` (⭐ 1376)
-   - By momentmaker | 711 points
-   - Source: hackernews
+2. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `LLM`, `Core` (⭐ 2752)
+   - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+   - Source: github
 
-4. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 1126)
+3. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 1292)
    - The agent that grows with you
    - Source: github
 
-5. **[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)** `RL`, `Core` (⭐ 691)
-   - By xnx | 337 points
-   - Source: hackernews
-
-6. **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** `LLM`, `Core` (⭐ 428)
+4. **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** `LLM`, `Core` (⭐ 1066)
    - Hundreds of models & providers. One command to find what runs on your hardware.
    - Source: github
 
-7. **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** `Framework`, `RL`, `Core` (⭐ 109)
-   - Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+5. **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** `LLM`, `RL`, `Core` (⭐ 986)
+   - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
    - Source: github
+
+6. **[Gemini Agent](https://gemini.google/overview/agent/)** `LLM`, `RL` (⭐ 955)
+   - By asdfologist | 464 points
+   - Source: hackernews
+
+7. **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** `LLM`, `Core` (⭐ 648)
+   - By bigwheels | 300 points
+   - Source: hackernews
+
+8. **[Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)** `RL`, `Core` (⭐ 106)
+   - By vilasa | 12 points
+   - Source: hackernews
 
 
 <!-- TRENDING_END -->
