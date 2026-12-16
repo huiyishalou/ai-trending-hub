@@ -14,39 +14,31 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-15
+### 2026-12-16
 
-1. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 2875)
-   - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-   - Source: github
-
-2. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `LLM`, `Core` (⭐ 2752)
+1. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `LLM`, `Core` (⭐ 5774)
    - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
    - Source: github
 
-3. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 1292)
+2. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 3057)
+   - Autonomous Hacking Agent for Red Team
+   - Source: github
+
+3. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 1868)
+   - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+   - Source: github
+
+4. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 1736)
+   - Skills for Real Engineers. Straight from my .agents directory.
+   - Source: github
+
+5. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 1294)
    - The agent that grows with you
    - Source: github
 
-4. **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** `LLM`, `Core` (⭐ 1066)
-   - Hundreds of models & providers. One command to find what runs on your hardware.
+6. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1082)
+   - An agentic skills framework & software development methodology that works.
    - Source: github
-
-5. **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** `LLM`, `RL`, `Core` (⭐ 986)
-   - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-   - Source: github
-
-6. **[Gemini Agent](https://gemini.google/overview/agent/)** `LLM`, `RL` (⭐ 955)
-   - By asdfologist | 464 points
-   - Source: hackernews
-
-7. **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** `LLM`, `Core` (⭐ 648)
-   - By bigwheels | 300 points
-   - Source: hackernews
-
-8. **[Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)** `RL`, `Core` (⭐ 106)
-   - By vilasa | 12 points
-   - Source: hackernews
 
 
 <!-- TRENDING_END -->
