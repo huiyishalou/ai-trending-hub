@@ -16,28 +16,36 @@
 
 ### 2026-12-16
 
-1. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `LLM`, `Core` (⭐ 5774)
-   - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-   - Source: github
-
-2. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 3057)
+1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 4731)
    - Autonomous Hacking Agent for Red Team
    - Source: github
 
-3. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** `LLM`, `NLP`, `RL` (⭐ 1868)
-   - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+2. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `LLM`, `Core` (⭐ 3854)
+   - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
    - Source: github
 
-4. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 1736)
+3. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2384)
    - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-5. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 1294)
-   - The agent that grows with you
+4. **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** `LLM`, `RL`, `Core` (⭐ 1738)
+   - from vibe coding to agentic engineering - practice makes claude perfect
    - Source: github
 
-6. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1082)
-   - An agentic skills framework & software development methodology that works.
+5. **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** `RL`, `Core`, `Tools` (⭐ 414)
+   - No description
+   - Source: github
+
+6. **[New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark)** `LLM`, `Research` (⭐ 328)
+   - By danvdb | 82 points
+   - Source: hackernews
+
+7. **[LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)** `Framework`, `Core` (⭐ 106)
+   - By kfrancesco1 | 12 points
+   - Source: hackernews
+
+8. **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** `LLM`, `Core` (⭐ 92)
+   - Community maintained hardware plugin for vLLM on Huawei Ascend
    - Source: github
 
 
