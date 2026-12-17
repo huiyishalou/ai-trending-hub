@@ -14,38 +14,30 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-16
+### 2026-12-17
 
-1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 4731)
+1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 2602)
    - Autonomous Hacking Agent for Red Team
    - Source: github
 
-2. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `LLM`, `Core` (⭐ 3854)
-   - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-   - Source: github
-
-3. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2384)
+2. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2435)
    - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-4. **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** `LLM`, `RL`, `Core` (⭐ 1738)
+3. **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** `LLM`, `RL`, `Core` (⭐ 2406)
    - from vibe coding to agentic engineering - practice makes claude perfect
    - Source: github
 
-5. **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** `RL`, `Core`, `Tools` (⭐ 414)
-   - No description
+4. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1061)
+   - An agentic skills framework & software development methodology that works.
    - Source: github
 
-6. **[New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark)** `LLM`, `Research` (⭐ 328)
-   - By danvdb | 82 points
-   - Source: hackernews
+5. **[commaai/openpilot](https://github.com/commaai/openpilot)** `RL`, `Robotics`, `Core` (⭐ 547)
+   - openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+   - Source: github
 
-7. **[LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)** `Framework`, `Core` (⭐ 106)
-   - By kfrancesco1 | 12 points
-   - Source: hackernews
-
-8. **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** `LLM`, `Core` (⭐ 92)
-   - Community maintained hardware plugin for vLLM on Huawei Ascend
+6. **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** `LLM`, `RL`, `Core` (⭐ 529)
+   - Skills for the Gemini API, SDK and model/agent interactions
    - Source: github
 
 
