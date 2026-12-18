@@ -14,30 +14,38 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-17
+### 2026-12-18
 
-1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 2602)
-   - Autonomous Hacking Agent for Red Team
-   - Source: github
-
-2. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2435)
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2257)
    - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-3. **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** `LLM`, `RL`, `Core` (⭐ 2406)
+2. **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** `LLM`, `RL`, `Core` (⭐ 2242)
    - from vibe coding to agentic engineering - practice makes claude perfect
    - Source: github
 
-4. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1061)
-   - An agentic skills framework & software development methodology that works.
+3. **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** `LLM`, `RL`, `Core` (⭐ 1373)
+   - Skills for the Gemini API, SDK and model/agent interactions
    - Source: github
 
-5. **[commaai/openpilot](https://github.com/commaai/openpilot)** `RL`, `Robotics`, `Core` (⭐ 547)
+4. **[commaai/openpilot](https://github.com/commaai/openpilot)** `RL`, `Robotics`, `Core` (⭐ 1359)
    - openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
    - Source: github
 
-6. **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** `LLM`, `RL`, `Core` (⭐ 529)
-   - Skills for the Gemini API, SDK and model/agent interactions
+5. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1311)
+   - An agentic skills framework & software development methodology that works.
+   - Source: github
+
+6. **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** `LLM`, `Core` (⭐ 326)
+   - Community maintained hardware plugin for vLLM on Huawei Ascend
+   - Source: github
+
+7. **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** `Framework`, `Research`, `Core` (⭐ 115)
+   - PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
+   - Source: github
+
+8. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 86)
+   - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
    - Source: github
 
 
