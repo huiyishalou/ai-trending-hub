@@ -14,38 +14,46 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-18
+### 2026-12-19
 
-1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2257)
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2127)
    - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-2. **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** `LLM`, `RL`, `Core` (⭐ 2242)
-   - from vibe coding to agentic engineering - practice makes claude perfect
+2. **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** `LLM`, `RL`, `Robotics`, `Research`, `Core` (⭐ 1330)
+   - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
    - Source: github
 
-3. **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** `LLM`, `RL`, `Core` (⭐ 1373)
+3. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1133)
+   - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+   - Source: github
+
+4. **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** `LLM`, `RL`, `Core` (⭐ 928)
    - Skills for the Gemini API, SDK and model/agent interactions
    - Source: github
 
-4. **[commaai/openpilot](https://github.com/commaai/openpilot)** `RL`, `Robotics`, `Core` (⭐ 1359)
+5. **[commaai/openpilot](https://github.com/commaai/openpilot)** `RL`, `Robotics`, `Core` (⭐ 761)
    - openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
    - Source: github
 
-5. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1311)
-   - An agentic skills framework & software development methodology that works.
-   - Source: github
-
-6. **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** `LLM`, `Core` (⭐ 326)
-   - Community maintained hardware plugin for vLLM on Huawei Ascend
-   - Source: github
-
-7. **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** `Framework`, `Research`, `Core` (⭐ 115)
+6. **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** `Framework`, `Research`, `Core` (⭐ 597)
    - PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
    - Source: github
 
-8. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 86)
-   - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+7. **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** `Framework`, `Core` (⭐ 462)
+   - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+   - Source: github
+
+8. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** `LLM`, `RL`, `Core` (⭐ 242)
+   - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+   - Source: github
+
+9. **[antirez/ds4](https://github.com/antirez/ds4)** `LLM`, `Core` (⭐ 162)
+   - DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+   - Source: github
+
+10. **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** `Vision`, `Framework`, `RL`, `Core`, `Tools` (⭐ 103)
+   - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
    - Source: github
 
 
