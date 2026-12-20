@@ -14,47 +14,31 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-19
+### 2026-12-20
 
-1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2127)
-   - Skills for Real Engineers. Straight from my .agents directory.
-   - Source: github
-
-2. **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** `LLM`, `RL`, `Robotics`, `Research`, `Core` (⭐ 1330)
-   - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
-   - Source: github
-
-3. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1133)
-   - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-   - Source: github
-
-4. **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** `LLM`, `RL`, `Core` (⭐ 928)
-   - Skills for the Gemini API, SDK and model/agent interactions
-   - Source: github
-
-5. **[commaai/openpilot](https://github.com/commaai/openpilot)** `RL`, `Robotics`, `Core` (⭐ 761)
-   - openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-   - Source: github
-
-6. **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** `Framework`, `Research`, `Core` (⭐ 597)
-   - PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-   - Source: github
-
-7. **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** `Framework`, `Core` (⭐ 462)
-   - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
-   - Source: github
-
-8. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** `LLM`, `RL`, `Core` (⭐ 242)
+1. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** `LLM`, `RL`, `Core` (⭐ 1196)
    - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
    - Source: github
 
-9. **[antirez/ds4](https://github.com/antirez/ds4)** `LLM`, `Core` (⭐ 162)
+2. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1015)
+   - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+   - Source: github
+
+3. **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** `Vision`, `Framework`, `RL`, `Core`, `Tools` (⭐ 668)
+   - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+   - Source: github
+
+4. **[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)** `LLM`, `Framework`, `Core` (⭐ 464)
+   - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+   - Source: github
+
+5. **[antirez/ds4](https://github.com/antirez/ds4)** `LLM`, `Core` (⭐ 391)
    - DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
    - Source: github
 
-10. **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** `Vision`, `Framework`, `RL`, `Core`, `Tools` (⭐ 103)
-   - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-   - Source: github
+6. **[Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)** `NLP`, `Core`, `Tools` (⭐ 287)
+   - By embedding-shape | 128 points
+   - Source: hackernews
 
 
 <!-- TRENDING_END -->
