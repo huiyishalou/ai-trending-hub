@@ -14,31 +14,39 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-20
+### 2026-12-21
 
-1. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** `LLM`, `RL`, `Core` (⭐ 1196)
-   - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-   - Source: github
-
-2. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1015)
+1. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1481)
    - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
    - Source: github
 
-3. **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** `Vision`, `Framework`, `RL`, `Core`, `Tools` (⭐ 668)
+2. **[affaan-m/ECC](https://github.com/affaan-m/ECC)** `LLM`, `RL`, `Research`, `Core` (⭐ 1182)
+   - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+   - Source: github
+
+3. **[Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)** `LLM`, `Core` (⭐ 1114)
+   - By ModelForge | 574 points
+   - Source: hackernews
+
+4. **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** `LLM`, `Core` (⭐ 994)
+   - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+   - Source: github
+
+5. **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** `Vision`, `Framework`, `RL`, `Core`, `Tools` (⭐ 929)
    - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
    - Source: github
 
-4. **[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)** `LLM`, `Framework`, `Core` (⭐ 464)
-   - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
-   - Source: github
-
-5. **[antirez/ds4](https://github.com/antirez/ds4)** `LLM`, `Core` (⭐ 391)
-   - DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-   - Source: github
-
-6. **[Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)** `NLP`, `Core`, `Tools` (⭐ 287)
-   - By embedding-shape | 128 points
+6. **[Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)** `Robotics`, `Research`, `Core` (⭐ 500)
+   - By frostbyte7 | 211 points
    - Source: hackernews
+
+7. **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** `LLM`, `Core` (⭐ 252)
+   - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+   - Source: github
+
+8. **[scenario-labs/skills](https://github.com/scenario-labs/skills)** `Vision`, `RL`, `Core` (⭐ 229)
+   - Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+   - Source: github
 
 
 <!-- TRENDING_END -->
