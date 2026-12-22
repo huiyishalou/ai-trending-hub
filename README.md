@@ -14,38 +14,38 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-21
+### 2026-12-22
 
-1. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1481)
+1. **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** `LLM`, `RL`, `Research` (⭐ 1729)
+   - By MonLiH | 874 points
+   - Source: hackernews
+
+2. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** `LLM`, `RL`, `Core` (⭐ 1580)
+   - 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+   - Source: github
+
+3. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1502)
    - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
    - Source: github
 
-2. **[affaan-m/ECC](https://github.com/affaan-m/ECC)** `LLM`, `RL`, `Research`, `Core` (⭐ 1182)
-   - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-   - Source: github
-
-3. **[Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)** `LLM`, `Core` (⭐ 1114)
-   - By ModelForge | 574 points
-   - Source: hackernews
-
-4. **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** `LLM`, `Core` (⭐ 994)
+4. **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** `LLM`, `Core` (⭐ 1148)
    - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
    - Source: github
 
-5. **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** `Vision`, `Framework`, `RL`, `Core`, `Tools` (⭐ 929)
-   - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+5. **[earendil-works/pi](https://github.com/earendil-works/pi)** `LLM`, `RL`, `Core` (⭐ 597)
+   - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
    - Source: github
 
-6. **[Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)** `Robotics`, `Research`, `Core` (⭐ 500)
-   - By frostbyte7 | 211 points
+6. **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** `Framework`, `RL` (⭐ 222)
+   - UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+   - Source: github
+
+7. **[A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)** `NLP`, `Core` (⭐ 190)
+   - By bearbin | 52 points
    - Source: hackernews
 
-7. **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** `LLM`, `Core` (⭐ 252)
-   - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-   - Source: github
-
-8. **[scenario-labs/skills](https://github.com/scenario-labs/skills)** `Vision`, `RL`, `Core` (⭐ 229)
-   - Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+8. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `LLM`, `RL`, `Core` (⭐ 138)
+   - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
    - Source: github
 
 
