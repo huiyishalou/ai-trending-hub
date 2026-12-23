@@ -14,39 +14,39 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-22
+### 2026-12-23
 
-1. **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** `LLM`, `RL`, `Research` (⭐ 1729)
-   - By MonLiH | 874 points
-   - Source: hackernews
-
-2. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** `LLM`, `RL`, `Core` (⭐ 1580)
-   - 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-   - Source: github
-
-3. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1502)
+1. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1223)
    - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
    - Source: github
 
-4. **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** `LLM`, `Core` (⭐ 1148)
+2. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** `LLM`, `RL`, `Core` (⭐ 1063)
+   - 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+   - Source: github
+
+3. **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** `LLM`, `Core` (⭐ 1015)
    - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
    - Source: github
 
-5. **[earendil-works/pi](https://github.com/earendil-works/pi)** `LLM`, `RL`, `Core` (⭐ 597)
+4. **[earendil-works/pi](https://github.com/earendil-works/pi)** `LLM`, `RL`, `Core` (⭐ 1000)
    - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
    - Source: github
 
-6. **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** `Framework`, `RL` (⭐ 222)
+5. **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** `Framework`, `RL` (⭐ 915)
    - UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
    - Source: github
 
-7. **[A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)** `NLP`, `Core` (⭐ 190)
-   - By bearbin | 52 points
-   - Source: hackernews
-
-8. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `LLM`, `RL`, `Core` (⭐ 138)
+6. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `LLM`, `RL`, `Core` (⭐ 793)
    - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
    - Source: github
+
+7. **[Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)** `LLM`, `Core` (⭐ 371)
+   - By cromka | 146 points
+   - Source: hackernews
+
+8. **[Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)** `LLM`, `RL`, `Core` (⭐ 237)
+   - By ifiamyourllm | 95 points
+   - Source: hackernews
 
 
 <!-- TRENDING_END -->
