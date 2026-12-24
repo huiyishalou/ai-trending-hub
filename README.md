@@ -14,39 +14,43 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-23
+### 2026-12-24
 
-1. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 1223)
-   - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+1. **[stablyai/orca](https://github.com/stablyai/orca)** `LLM`, `Core` (⭐ 5467)
+   - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
    - Source: github
 
-2. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** `LLM`, `RL`, `Core` (⭐ 1063)
-   - 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+2. **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** `LLM`, `Robotics` (⭐ 1920)
+   - The best way to control Claude Code, Codex and more from any computer or phone
    - Source: github
 
-3. **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** `LLM`, `Core` (⭐ 1015)
-   - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+3. **[google-gemini/demolab](https://github.com/google-gemini/demolab)** `LLM`, `Core`, `Tools` (⭐ 1077)
+   - Skills, prompts, and scripts used to build and reproduce Gemini model demos
    - Source: github
 
-4. **[earendil-works/pi](https://github.com/earendil-works/pi)** `LLM`, `RL`, `Core` (⭐ 1000)
-   - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-   - Source: github
+4. **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)** `NLP`, `Core` (⭐ 974)
+   - By hubraumhugo | 468 points
+   - Source: hackernews
 
-5. **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** `Framework`, `RL` (⭐ 915)
-   - UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
-   - Source: github
-
-6. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `LLM`, `RL`, `Core` (⭐ 793)
+5. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `LLM`, `RL`, `Core` (⭐ 831)
    - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
    - Source: github
 
-7. **[Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)** `LLM`, `Core` (⭐ 371)
-   - By cromka | 146 points
+6. **[earendil-works/pi](https://github.com/earendil-works/pi)** `LLM`, `RL`, `Core` (⭐ 802)
+   - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+   - Source: github
+
+7. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** `RL`, `Core` (⭐ 737)
+   - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+   - Source: github
+
+8. **[The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)** `LLM`, `RL` (⭐ 536)
+   - By rbanffy | 231 points
    - Source: hackernews
 
-8. **[Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)** `LLM`, `RL`, `Core` (⭐ 237)
-   - By ifiamyourllm | 95 points
-   - Source: hackernews
+9. **[f/prompts.chat](https://github.com/f/prompts.chat)** `LLM`, `Tools` (⭐ 323)
+   - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+   - Source: github
 
 
 <!-- TRENDING_END -->
