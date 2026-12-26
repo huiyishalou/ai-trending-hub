@@ -14,26 +14,22 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-25
+### 2026-12-26
 
-1. **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** `LLM`, `RL` (⭐ 4343)
-   - dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+1. **[future-agi/future-agi](https://github.com/future-agi/future-agi)** `LLM`, `RL`, `Research`, `Core` (⭐ 2172)
+   - Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
    - Source: github
 
-2. **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** `LLM`, `Robotics` (⭐ 2339)
-   - The best way to control Claude Code, Codex and more from any computer or phone
-   - Source: github
-
-3. **[google-gemini/demolab](https://github.com/google-gemini/demolab)** `LLM`, `Core`, `Tools` (⭐ 1675)
+2. **[google-gemini/demolab](https://github.com/google-gemini/demolab)** `LLM`, `Core`, `Tools` (⭐ 1412)
    - Skills, prompts, and scripts used to build and reproduce Gemini model demos
    - Source: github
 
-4. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `LLM`, `RL`, `Core` (⭐ 858)
+3. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `LLM`, `RL`, `Core` (⭐ 826)
    - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
    - Source: github
 
-5. **[mlflow/mlflow](https://github.com/mlflow/mlflow)** `LLM`, `RL`, `Robotics`, `Core` (⭐ 231)
-   - The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+4. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 122)
+   - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
    - Source: github
 
 
