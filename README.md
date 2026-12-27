@@ -14,23 +14,39 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-26
+### 2026-12-27
 
-1. **[future-agi/future-agi](https://github.com/future-agi/future-agi)** `LLM`, `RL`, `Research`, `Core` (⭐ 2172)
-   - Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+1. **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** `RL`, `Core` (⭐ 3522)
+   - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
    - Source: github
 
-2. **[google-gemini/demolab](https://github.com/google-gemini/demolab)** `LLM`, `Core`, `Tools` (⭐ 1412)
+2. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 1762)
+   - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+   - Source: github
+
+3. **[google-gemini/demolab](https://github.com/google-gemini/demolab)** `LLM`, `Core`, `Tools` (⭐ 996)
    - Skills, prompts, and scripts used to build and reproduce Gemini model demos
    - Source: github
 
-3. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `LLM`, `RL`, `Core` (⭐ 826)
-   - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+4. **[openai/whisper](https://github.com/openai/whisper)** `Vision`, `Core` (⭐ 499)
+   - Robust Speech Recognition via Large-Scale Weak Supervision
    - Source: github
 
-4. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 122)
-   - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+5. **[Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)** `LLM`, `Vision` (⭐ 470)
+   - By dguard | 188 points
+   - Source: hackernews
+
+6. **[NVIDIA/warp](https://github.com/NVIDIA/warp)** `Framework`, `Robotics`, `Core` (⭐ 419)
+   - A Python framework for GPU-accelerated simulation, robotics, and machine learning.
    - Source: github
+
+7. **[WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)** `NLP`, `RL` (⭐ 281)
+   - By JDDunn9 | 96 points
+   - Source: hackernews
+
+8. **[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)** `RL`, `Core` (⭐ 98)
+   - By acossta | 8 points
+   - Source: hackernews
 
 
 <!-- TRENDING_END -->
