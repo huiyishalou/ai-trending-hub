@@ -14,38 +14,34 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-27
+### 2026-12-28
 
-1. **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** `RL`, `Core` (⭐ 3522)
+1. **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** `RL`, `Core` (⭐ 4067)
    - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
    - Source: github
 
-2. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 1762)
+2. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 2809)
+   - Autonomous Hacking Agent for Red Team
+   - Source: github
+
+3. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 1967)
    - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
    - Source: github
 
-3. **[google-gemini/demolab](https://github.com/google-gemini/demolab)** `LLM`, `Core`, `Tools` (⭐ 996)
-   - Skills, prompts, and scripts used to build and reproduce Gemini model demos
+4. **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** `RL`, `Core` (⭐ 1628)
+   - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
    - Source: github
 
-4. **[openai/whisper](https://github.com/openai/whisper)** `Vision`, `Core` (⭐ 499)
-   - Robust Speech Recognition via Large-Scale Weak Supervision
-   - Source: github
-
-5. **[Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)** `LLM`, `Vision` (⭐ 470)
-   - By dguard | 188 points
-   - Source: hackernews
-
-6. **[NVIDIA/warp](https://github.com/NVIDIA/warp)** `Framework`, `Robotics`, `Core` (⭐ 419)
+5. **[NVIDIA/warp](https://github.com/NVIDIA/warp)** `Framework`, `Robotics`, `Core` (⭐ 1269)
    - A Python framework for GPU-accelerated simulation, robotics, and machine learning.
    - Source: github
 
-7. **[WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)** `NLP`, `RL` (⭐ 281)
-   - By JDDunn9 | 96 points
+6. **[SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)** `LLM`, `Core` (⭐ 716)
+   - By djbonka | 338 points
    - Source: hackernews
 
-8. **[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)** `RL`, `Core` (⭐ 98)
-   - By acossta | 8 points
+7. **[Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)** `LLM`, `Core` (⭐ 139)
+   - By pluc | 17 points
    - Source: hackernews
 
 
