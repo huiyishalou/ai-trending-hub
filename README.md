@@ -14,34 +14,42 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-28
+### 2026-12-29
 
-1. **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** `RL`, `Core` (⭐ 4067)
-   - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-   - Source: github
-
-2. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 2809)
+1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 4549)
    - Autonomous Hacking Agent for Red Team
    - Source: github
 
-3. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 1967)
-   - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-   - Source: github
-
-4. **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** `RL`, `Core` (⭐ 1628)
+2. **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** `RL`, `Core` (⭐ 3432)
    - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
    - Source: github
 
-5. **[NVIDIA/warp](https://github.com/NVIDIA/warp)** `Framework`, `Robotics`, `Core` (⭐ 1269)
-   - A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+3. **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** `RL`, `Core` (⭐ 3085)
+   - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
    - Source: github
 
-6. **[SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)** `LLM`, `Core` (⭐ 716)
-   - By djbonka | 338 points
+4. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 1952)
+   - Skills for Real Engineers. Straight from my .agents directory.
+   - Source: github
+
+5. **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)** `LLM`, `Core` (⭐ 1532)
+   - By airhangerf15 | 806 points
    - Source: hackernews
 
-7. **[Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)** `LLM`, `Core` (⭐ 139)
-   - By pluc | 17 points
+6. **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** `RL`, `Core` (⭐ 971)
+   - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+   - Source: github
+
+7. **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)** `RL`, `Core` (⭐ 871)
+   - By g0xA52A2A | 437 points
+   - Source: hackernews
+
+8. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 741)
+   - The agent that grows with you
+   - Source: github
+
+9. **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** `LLM`, `RL`, `Core` (⭐ 210)
+   - By CostasSarantino | 30 points
    - Source: hackernews
 
 
