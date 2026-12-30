@@ -14,43 +14,47 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-29
+### 2026-12-30
 
-1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 4549)
+1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 3674)
    - Autonomous Hacking Agent for Red Team
    - Source: github
 
-2. **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** `RL`, `Core` (⭐ 3432)
-   - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-   - Source: github
-
-3. **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** `RL`, `Core` (⭐ 3085)
-   - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-   - Source: github
-
-4. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 1952)
+2. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 3086)
    - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-5. **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)** `LLM`, `Core` (⭐ 1532)
-   - By airhangerf15 | 806 points
-   - Source: hackernews
-
-6. **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** `RL`, `Core` (⭐ 971)
+3. **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** `RL`, `Core` (⭐ 1960)
    - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
    - Source: github
 
-7. **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)** `RL`, `Core` (⭐ 871)
-   - By g0xA52A2A | 437 points
-   - Source: hackernews
-
-8. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 741)
+4. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 1486)
    - The agent that grows with you
    - Source: github
 
-9. **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** `LLM`, `RL`, `Core` (⭐ 210)
-   - By CostasSarantino | 30 points
+5. **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** `LLM`, `RL`, `Core` (⭐ 1186)
+   - By CostasSarantino | 572 points
    - Source: hackernews
+
+6. **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** `LLM`, `RL`, `Core` (⭐ 1137)
+   - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+   - Source: github
+
+7. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1075)
+   - An agentic skills framework & software development methodology that works.
+   - Source: github
+
+8. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `Framework`, `RL` (⭐ 931)
+   - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+   - Source: github
+
+9. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 907)
+   - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+   - Source: github
+
+10. **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** `LLM`, `RL`, `Core` (⭐ 741)
+   - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+   - Source: github
 
 
 <!-- TRENDING_END -->
