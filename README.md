@@ -14,46 +14,42 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-30
+### 2026-12-31
 
-1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `RL`, `Robotics` (⭐ 3674)
-   - Autonomous Hacking Agent for Red Team
-   - Source: github
-
-2. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 3086)
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2689)
    - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-3. **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** `RL`, `Core` (⭐ 1960)
-   - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-   - Source: github
-
-4. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** `RL`, `Research` (⭐ 1486)
-   - The agent that grows with you
-   - Source: github
-
-5. **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** `LLM`, `RL`, `Core` (⭐ 1186)
-   - By CostasSarantino | 572 points
-   - Source: hackernews
-
-6. **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** `LLM`, `RL`, `Core` (⭐ 1137)
-   - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
-   - Source: github
-
-7. **[obra/superpowers](https://github.com/obra/superpowers)** `Framework`, `RL` (⭐ 1075)
-   - An agentic skills framework & software development methodology that works.
-   - Source: github
-
-8. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `Framework`, `RL` (⭐ 931)
+2. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `Framework`, `RL` (⭐ 2170)
    - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
    - Source: github
 
-9. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 907)
+3. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 1778)
    - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
    - Source: github
 
-10. **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** `LLM`, `RL`, `Core` (⭐ 741)
-   - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+4. **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** `RL`, `Research`, `Tools` (⭐ 752)
+   - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
+   - Source: github
+
+5. **[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)** `LLM`, `Core` (⭐ 716)
+   - By ff00rr | 278 points
+   - Source: hackernews
+
+6. **[Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)** `Vision` (⭐ 354)
+   - By sunmodza | 130 points
+   - Source: hackernews
+
+7. **[JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/)** `Robotics`, `Core` (⭐ 172)
+   - By ilamont | 49 points
+   - Source: hackernews
+
+8. **[Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)** `NLP`, `Core` (⭐ 148)
+   - By zdw | 29 points
+   - Source: hackernews
+
+9. **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** `RL`, `Core` (⭐ 61)
+   - 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
    - Source: github
 
 
