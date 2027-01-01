@@ -14,42 +14,38 @@
 
 <!-- TRENDING_START -->
 
-### 2026-12-31
+### 2027-01-01
 
-1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2689)
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 1915)
    - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-2. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `Framework`, `RL` (⭐ 2170)
+2. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `Framework`, `RL` (⭐ 1666)
    - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
    - Source: github
 
-3. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** `LLM`, `RL` (⭐ 1778)
-   - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+3. **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** `Framework`, `RL`, `Core` (⭐ 706)
+   - The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
    - Source: github
 
-4. **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** `RL`, `Research`, `Tools` (⭐ 752)
-   - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
-   - Source: github
-
-5. **[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)** `LLM`, `Core` (⭐ 716)
-   - By ff00rr | 278 points
-   - Source: hackernews
-
-6. **[Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)** `Vision` (⭐ 354)
-   - By sunmodza | 130 points
-   - Source: hackernews
-
-7. **[JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/)** `Robotics`, `Core` (⭐ 172)
-   - By ilamont | 49 points
-   - Source: hackernews
-
-8. **[Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)** `NLP`, `Core` (⭐ 148)
-   - By zdw | 29 points
-   - Source: hackernews
-
-9. **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** `RL`, `Core` (⭐ 61)
+4. **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** `RL`, `Core` (⭐ 584)
    - 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+   - Source: github
+
+5. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 565)
+   - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+   - Source: github
+
+6. **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** `RL`, `Core` (⭐ 426)
+   - Build voice agents with open-source models
+   - Source: github
+
+7. **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** `Vision`, `Framework`, `RL`, `Research`, `Core`, `Tools` (⭐ 359)
+   - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
+   - Source: github
+
+8. **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** `LLM`, `Core` (⭐ 148)
+   - Hundreds of models & providers. One command to find what runs on your hardware.
    - Source: github
 
 
