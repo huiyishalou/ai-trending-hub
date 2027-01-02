@@ -14,39 +14,39 @@
 
 <!-- TRENDING_START -->
 
-### 2027-01-01
+### 2027-01-02
 
-1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 1915)
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** `RL`, `Core` (⭐ 2753)
    - Skills for Real Engineers. Straight from my .agents directory.
    - Source: github
 
-2. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `Framework`, `RL` (⭐ 1666)
+2. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `Framework`, `RL` (⭐ 2040)
    - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
    - Source: github
 
-3. **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** `Framework`, `RL`, `Core` (⭐ 706)
-   - The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
-   - Source: github
-
-4. **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** `RL`, `Core` (⭐ 584)
-   - 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
-   - Source: github
-
-5. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 565)
-   - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
-   - Source: github
-
-6. **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** `RL`, `Core` (⭐ 426)
-   - Build voice agents with open-source models
-   - Source: github
-
-7. **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** `Vision`, `Framework`, `RL`, `Research`, `Core`, `Tools` (⭐ 359)
+3. **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** `Vision`, `Framework`, `RL`, `Research`, `Core`, `Tools` (⭐ 1493)
    - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
    - Source: github
 
-8. **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** `LLM`, `Core` (⭐ 148)
+4. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** `LLM`, `Vision`, `RL`, `Core` (⭐ 943)
+   - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+   - Source: github
+
+5. **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** `LLM`, `Core` (⭐ 774)
    - Hundreds of models & providers. One command to find what runs on your hardware.
    - Source: github
+
+6. **[stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)** `NLP`, `Framework`, `Core`, `Tools` (⭐ 757)
+   - DSPy: The framework for programming—not prompting—language models
+   - Source: github
+
+7. **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** `RL`, `Core` (⭐ 746)
+   - 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+   - Source: github
+
+8. **[Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie](https://data.pewdiepie.com/)** `LLM`, `Framework`, `Tools` (⭐ 389)
+   - By wiradikusuma | 136 points
+   - Source: hackernews
 
 
 <!-- TRENDING_END -->
